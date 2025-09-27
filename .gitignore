@@ -1,0 +1,23 @@
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sensitive data
+*.secret
+*.key
+*.pem
+
+# Cache directories
+__pycache__/
+.cache/
+
+# Fish shell generated files
+.config/fish/fish_variables
+.config/fish/completions/
+.config/fish/conf.d/
+
+# Neovim
+.config/nvim/.netrwhist
+.config/nvim/plugin/
